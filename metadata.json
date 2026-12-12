@@ -1,0 +1,6 @@
+{
+  "name": "GetModHub",
+  "description": "Verified PC software, system utilities, creator suites, and community game mod packs directory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
